@@ -21,7 +21,7 @@
 
 ## Android 端实际界面
 
-<img src="assets/Screenshot_20260916_204436.jpg" width="340" alt="纠错 Pro 安卓端实际运行界面" />
+<img src="assets/Screenshot_20261129_094116.jpg" width="340" alt="纠错 Pro 安卓端实际运行界面" />
 
 [查看更多软件截图](assets/)
 
