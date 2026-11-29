@@ -21,7 +21,10 @@
 
 ## Android 端实际界面
 
-<img src="android-correction.webp" width="340" alt="纠错 Pro 安卓端专业模式的真实校对结果" />
+<img src="assets/Screenshot_20260916_204436.jpg" width="340" alt="纠错 Pro 安卓端实际运行界面" />
+
+[查看更多软件截图](assets/)
+
 
 示例为专业模式的一次实际校对：界面记录 632 字、6 处修改、耗时 0.27 秒。仅为本次文本及设备的运行示例，不代表所有场景的速度或准确率。
 
