@@ -1,7 +1,7 @@
 # 纠错 Pro（Dedede-Corrector）技术报告
 
 项目作者：Qi  
-更新日期：2026 年 12 月 31 日  
+更新日期：2027 年 1 月 1 日  
 适用范围：Android / Windows / macOS
 文档性质：公开技术报告
 
